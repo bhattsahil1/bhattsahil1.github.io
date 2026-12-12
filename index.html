@@ -1,9 +1,105 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0; url='https://researchweb.iiit.ac.in/~sahil.bhatt/'" />
-  </head>
-  <body>
-    <p>Please follow <a href="https://researchweb.iiit.ac.in/~sahil.bhatt/">this link</a>.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahil Bhatt</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <meta name="description" content="Sahil Bhatt, AI/ML Engineer.">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #222;
+      --muted: #666;
+      --accent: #2f5d8a;
+      --line: #e4e1da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141414;
+        --text: #e8e6e1;
+        --muted: #9a978f;
+        --accent: #8ab4e0;
+        --line: #2c2c2c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.65 Georgia, "Times New Roman", serif;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 64px 24px 48px;
+    }
+    header { display: flex; gap: 24px; align-items: center; margin-bottom: 32px; }
+    header img {
+      width: 112px; height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    h1 { font-size: 2rem; margin: 0 0 4px; line-height: 1.2; }
+    .tagline { margin: 0; color: var(--muted); }
+    h2 {
+      font: 600 0.8rem/1 system-ui, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 40px 0 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    p { margin: 0 0 14px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; font-family: system-ui, sans-serif; font-size: 0.95rem; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 480px) {
+      header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="portrait.jpg" alt="Sahil Bhatt" onerror="this.remove()">
+      <div>
+        <h1>Hi, I'm Sahil.</h1>
+        <p class="tagline">AI/ML Engineer.</p>
+        <div class="links">
+          <a href="https://github.com/bhattsahil1">GitHub</a>
+          <a href="https://www.linkedin.com/in/sahil-manoj-bhatt-3932b5185/">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?user=4rTuPgIAAAAJ&amp;hl=en">Google Scholar</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Intro paragraph goes here (Sahil will write it). -->
+
+    <h2>Work</h2>
+    <ul>
+      <li><strong>NXP Semiconductors</strong>, AI Engineer, 2025 - present </li>
+      <li><strong>Microsoft</strong>, Data Scientist/Software Engineer, 2023 to 2025</li>
+      <li><strong>IIIT Hyderabad</strong>, B.Tech and MS by Research in CSE, 2018 to 2023</li>
+    </ul>
+
+    <h2>Research</h2>
+    <ul>
+      <li><strong>TourismNLG</strong>: a set of language generation tasks  and models built around travel. ECIR 2023, which I presented in Dublin.</li>
+      <li><strong>Summarizing Indian-language news</strong>: our system for the FIRE 2022 ILSUM shared task.</li>
+      <li><strong>Spotting patronizing language</strong>: our entry to SemEval-2022 Task 4.</li>
+    </ul>
+    <p>All of these are on my <a href="https://scholar.google.com/citations?user=4rTuPgIAAAAJ&amp;hl=en">Google Scholar</a> page.</p>
+
+    <h2>Off the clock</h2>
+    <p>I run (one full marathon so far, and a handful of halves), cycle, learn languages, read about geography and culture, enjoy quizzing, and play the keyboard.</p>
+
+    <footer>&copy; 2026 Sahil Bhatt</footer>
+  </main>
+</body>
 </html>
